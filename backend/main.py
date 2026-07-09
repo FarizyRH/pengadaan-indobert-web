@@ -96,8 +96,9 @@ def format_input(data: PredictRequest) -> str:
 
 def load_dashboard_data_to_cache():
     global dashboard_cache
-    if not os.path.exists(DATA_FILE):
-        print(f"[Warning] Dataset file not found at {DATA_FILE}")
+    json_path = os.path.join(os.path.dirname(__file__), "dashboard_summary.json")
+    if not os.path.exists(json_path):
+        print(f"[Warning] Dashboard JSON not found at {json_path}")
         dashboard_cache = {
             "total_data": 0,
             "label_distribution": {"low": 0, "med": 0, "high": 0, "absurd": 0},
@@ -108,78 +109,13 @@ def load_dashboard_data_to_cache():
         }
         return
 
-    print("Loading dashboard dataset (this might take a minute)...")
-    total_data = 0
-    label_distribution = {'low': 0, 'med': 0, 'high': 0, 'absurd': 0}
-    jenis_pengadaan_distribution = {}
-    metode_distribution = {}
-    pagu_list = []
-    sample_data_dict = {'low': [], 'med': [], 'high': [], 'absurd': []}
-
+    print("Loading dashboard summary from JSON...")
     try:
-        with open(DATA_FILE, mode='r', encoding='utf-8') as f:
-            reader = csv.DictReader(f)
-            for row in reader:
-                total_data += 1
-                
-                label = row.get('tags.isInappropriate', '').strip()
-                if label in label_distribution:
-                    label_distribution[label] += 1
-                
-                jenis = row.get('jenisPengadaan', '').strip()
-                if jenis:
-                    jenis_pengadaan_distribution[jenis] = jenis_pengadaan_distribution.get(jenis, 0) + 1
-                    
-                metode = row.get('metode', '').strip()
-                if metode:
-                    metode_distribution[metode] = metode_distribution.get(metode, 0) + 1
-                    
-                pagu_str = row.get('pagu', '')
-                try:
-                    pagu = float(pagu_str)
-                    pagu_list.append(pagu)
-                except ValueError:
-                    pass
-                    
-                if label in sample_data_dict and len(sample_data_dict[label]) < 5:
-                    sample_data_dict[label].append({
-                        'paket': row.get('paket', ''),
-                        'lembaga': row.get('lembaga', ''),
-                        'metode': metode,
-                        'pagu': row.get('pagu', ''),
-                        'label': label
-                    })
-
-        sample_data = []
-        for lbl in ['low', 'med', 'high', 'absurd']:
-            sample_data.extend(sample_data_dict[lbl])
-
-        pagu_list.sort()
-        mean_pagu = sum(pagu_list) / len(pagu_list) if pagu_list else 0
-        max_pagu = pagu_list[-1] if pagu_list else 0
-        median_pagu = 0
-        if pagu_list:
-            n = len(pagu_list)
-            median_pagu = (pagu_list[n//2 - 1] + pagu_list[n//2]) / 2.0 if n % 2 == 0 else pagu_list[n//2]
-
-        top_jenis = dict(sorted(jenis_pengadaan_distribution.items(), key=lambda x: x[1], reverse=True)[:10])
-        top_metode = dict(sorted(metode_distribution.items(), key=lambda x: x[1], reverse=True)[:10])
-
-        dashboard_cache = {
-            "total_data": total_data,
-            "label_distribution": label_distribution,
-            "jenis_pengadaan_distribution": top_jenis,
-            "metode_distribution": top_metode,
-            "pagu_summary": {
-                "mean": mean_pagu,
-                "median": median_pagu,
-                "max": max_pagu
-            },
-            "sample_data": sample_data
-        }
+        with open(json_path, mode='r', encoding='utf-8') as f:
+            dashboard_cache = json.load(f)
         print("Dashboard data loaded successfully!")
     except Exception as e:
-        print(f"Error loading dataset: {e}")
+        print(f"Error loading dashboard JSON: {e}")
         traceback.print_exc()
 
 # ----------------- LIFESPAN & APP INIT -----------------

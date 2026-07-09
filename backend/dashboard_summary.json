@@ -1,0 +1,116 @@
+{
+  "total_data": 3009760,
+  "label_distribution": {
+    "low": 2846303,
+    "med": 134833,
+    "high": 24998,
+    "absurd": 3626
+  },
+  "jenis_pengadaan_distribution": {
+    "Barang": 1880906,
+    "Jasa Lainnya": 823447,
+    "Pekerjaan Konstruksi": 167882,
+    "Jasa Konsultansi": 137470,
+    "Barang, Jasa Lainnya": 16,
+    "Jasa Konsultansi, Barang": 1
+  },
+  "metode_distribution": {
+    "Pengadaan Langsung": 1416223,
+    "E-Purchasing": 1240771,
+    "Dikecualikan": 284584,
+    "Penunjukan Langsung": 35010,
+    "Tender": 22183,
+    "Seleksi": 10556,
+    "Pembayaran untuk Kontrak Tahun Jamak": 217,
+    "Tender Cepat": 198,
+    "Belum Ditentukan": 12,
+    "Darurat": 3
+  },
+  "pagu_summary": {
+    "mean": 213357535.9206162,
+    "median": 7899803.0,
+    "max": 14074328633000.0
+  },
+  "sample_data": [
+    {
+      "paket": "Pengadaan Jasa Kurasi  Pendukung Kegiatan Sub Komponen Manajemen Operasional Penunjang Tusi dan Output Publikasi dan Layanan Publik",
+      "jenisPengadaan": "Jasa Lainnya",
+      "metode": "Pengadaan Langsung",
+      "pagu": "100000000.0",
+      "lembaga": "Kementerian Pendidikan Dasar dan Menengah",
+      "label": "low"
+    },
+    {
+      "paket": "Belanja Obat-Obatan dan Bahan Medis-Oksigen dan Gas Medis Lainnya",
+      "jenisPengadaan": "Barang",
+      "metode": "E-Purchasing",
+      "pagu": "1651060000.0",
+      "lembaga": "Kab. Jepara",
+      "label": "low"
+    },
+    {
+      "paket": "Belanja Makanan dan Minuman Jamuan Tamu",
+      "jenisPengadaan": "Barang",
+      "metode": "Pengadaan Langsung",
+      "pagu": "3600000.0",
+      "lembaga": "Kab. Tegal",
+      "label": "low"
+    },
+    {
+      "paket": "Belanja Jasa Pelayanan Umum",
+      "jenisPengadaan": "Jasa Lainnya",
+      "metode": "E-Purchasing",
+      "pagu": "31000000.0",
+      "lembaga": "Kab. Bulungan",
+      "label": "low"
+    },
+    {
+      "paket": "Pemeliharaan Kendaraan Dinas Operasional Roda 4 (Double Gardan)",
+      "jenisPengadaan": "Jasa Lainnya",
+      "metode": "Penunjukan Langsung",
+      "pagu": "36000000.0",
+      "lembaga": "Badan Meteorologi, Klimatologi Dan Geofisika",
+      "label": "low"
+    },
+    {
+      "paket": "Perjalanan Dinas Luar Daerah Transport",
+      "jenisPengadaan": "Jasa Lainnya",
+      "metode": "Dikecualikan",
+      "pagu": "10000000.0",
+      "lembaga": "Kab. Way Kanan",
+      "label": "low"
+    },
+    {
+      "paket": "Pengadaan Peralatan Kantor",
+      "jenisPengadaan": "Barang",
+      "metode": "E-Purchasing",
+      "pagu": "801095456.0",
+      "lembaga": "Provinsi DKI Jakarta",
+      "label": "low"
+    },
+    {
+      "paket": "Konsultan Publikasi dan Layanan Publik",
+      "jenisPengadaan": "Jasa Lainnya",
+      "metode": "Pengadaan Langsung",
+      "pagu": "141914000.0",
+      "lembaga": "Kementerian Pendidikan Dasar dan Menengah",
+      "label": "low"
+    },
+    {
+      "paket": "Belanja Makanan dan Minuman Rapat",
+      "jenisPengadaan": "Barang",
+      "metode": "E-Purchasing",
+      "pagu": "10500000.0",
+      "lembaga": "Kab. Tebo",
+      "label": "low"
+    },
+    {
+      "paket": "Pengadaan Tenaga Petugas Kebersihan dan Satpam Tahun 2026",
+      "jenisPengadaan": "Jasa Lainnya",
+      "metode": "E-Purchasing",
+      "pagu": "519065000.0",
+      "lembaga": "Mahkamah Agung",
+      "label": "low"
+    }
+  ]
+}
