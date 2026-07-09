@@ -1,0 +1,16 @@
+# Node
+node_modules/
+frontend/dist/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.env
+
+# Large Models (GitHub limit is 100MB)
+backend/model/**/*.safetensors
+backend/model/**/*.bin
+
+# Datasets
+backend/data/*.csv
