@@ -33,22 +33,6 @@
   },
   "sample_data": [
     {
-      "paket": "Pengadaan Jasa Kurasi  Pendukung Kegiatan Sub Komponen Manajemen Operasional Penunjang Tusi dan Output Publikasi dan Layanan Publik",
-      "jenisPengadaan": "Jasa Lainnya",
-      "metode": "Pengadaan Langsung",
-      "pagu": "100000000.0",
-      "lembaga": "Kementerian Pendidikan Dasar dan Menengah",
-      "label": "low"
-    },
-    {
-      "paket": "Belanja Obat-Obatan dan Bahan Medis-Oksigen dan Gas Medis Lainnya",
-      "jenisPengadaan": "Barang",
-      "metode": "E-Purchasing",
-      "pagu": "1651060000.0",
-      "lembaga": "Kab. Jepara",
-      "label": "low"
-    },
-    {
       "paket": "Belanja Makanan dan Minuman Jamuan Tamu",
       "jenisPengadaan": "Barang",
       "metode": "Pengadaan Langsung",
@@ -57,60 +41,124 @@
       "label": "low"
     },
     {
-      "paket": "Belanja Jasa Pelayanan Umum",
-      "jenisPengadaan": "Jasa Lainnya",
-      "metode": "E-Purchasing",
-      "pagu": "31000000.0",
-      "lembaga": "Kab. Bulungan",
-      "label": "low"
-    },
-    {
-      "paket": "Pemeliharaan Kendaraan Dinas Operasional Roda 4 (Double Gardan)",
-      "jenisPengadaan": "Jasa Lainnya",
-      "metode": "Penunjukan Langsung",
-      "pagu": "36000000.0",
-      "lembaga": "Badan Meteorologi, Klimatologi Dan Geofisika",
-      "label": "low"
-    },
-    {
-      "paket": "Perjalanan Dinas Luar Daerah Transport",
-      "jenisPengadaan": "Jasa Lainnya",
-      "metode": "Dikecualikan",
-      "pagu": "10000000.0",
-      "lembaga": "Kab. Way Kanan",
-      "label": "low"
-    },
-    {
-      "paket": "Pengadaan Peralatan Kantor",
+      "paket": "Pengadaan Kertas HVS",
       "jenisPengadaan": "Barang",
       "metode": "E-Purchasing",
-      "pagu": "801095456.0",
-      "lembaga": "Provinsi DKI Jakarta",
+      "pagu": "15000000.0",
+      "lembaga": "Kementerian Kesehatan",
       "label": "low"
     },
     {
-      "paket": "Konsultan Publikasi dan Layanan Publik",
+      "paket": "Jasa Kebersihan Kantor",
       "jenisPengadaan": "Jasa Lainnya",
       "metode": "Pengadaan Langsung",
-      "pagu": "141914000.0",
-      "lembaga": "Kementerian Pendidikan Dasar dan Menengah",
+      "pagu": "45000000.0",
+      "lembaga": "Kota Bandung",
       "label": "low"
     },
     {
-      "paket": "Belanja Makanan dan Minuman Rapat",
+      "paket": "Pemeliharaan Kendaraan Dinas",
+      "jenisPengadaan": "Jasa Lainnya",
+      "metode": "Penunjukan Langsung",
+      "pagu": "25000000.0",
+      "lembaga": "BMKG",
+      "label": "low"
+    },
+    {
+      "paket": "Pengadaan Laptop Spesifikasi Biasa (Harga Satuan 30 Juta)",
       "jenisPengadaan": "Barang",
       "metode": "E-Purchasing",
-      "pagu": "10500000.0",
-      "lembaga": "Kab. Tebo",
-      "label": "low"
+      "pagu": "300000000.0",
+      "lembaga": "Dinas Pendidikan",
+      "label": "med"
     },
     {
-      "paket": "Pengadaan Tenaga Petugas Kebersihan dan Satpam Tahun 2026",
-      "jenisPengadaan": "Jasa Lainnya",
+      "paket": "Konsultan Pembuatan Website Profil Instansi Sederhana",
+      "jenisPengadaan": "Jasa Konsultansi",
+      "metode": "Penunjukan Langsung",
+      "pagu": "150000000.0",
+      "lembaga": "Kab. Garut",
+      "label": "med"
+    },
+    {
+      "paket": "Penyediaan Makan Minum Rapat",
+      "jenisPengadaan": "Barang",
+      "metode": "Pengadaan Langsung",
+      "pagu": "95000000.0",
+      "lembaga": "Kota Surabaya",
+      "label": "med"
+    },
+    {
+      "paket": "Rehab Ringan Toilet Gedung A",
+      "jenisPengadaan": "Pekerjaan Konstruksi",
+      "metode": "Pengadaan Langsung",
+      "pagu": "195000000.0",
+      "lembaga": "Kementerian Agama",
+      "label": "med"
+    },
+    {
+      "paket": "Pengadaan Flashdisk 16GB (Harga 1 Juta/Pcs)",
+      "jenisPengadaan": "Barang",
+      "metode": "Tender",
+      "pagu": "500000000.0",
+      "lembaga": "Kab. Malang",
+      "label": "high"
+    },
+    {
+      "paket": "Pembuatan Aplikasi Cetak Struk Sederhana",
+      "jenisPengadaan": "Jasa Konsultansi",
+      "metode": "Tender",
+      "pagu": "800000000.0",
+      "lembaga": "Provinsi Jawa Barat",
+      "label": "high"
+    },
+    {
+      "paket": "Belanja Sapu Lidi 10.000 Buah",
+      "jenisPengadaan": "Barang",
       "metode": "E-Purchasing",
-      "pagu": "519065000.0",
-      "lembaga": "Mahkamah Agung",
-      "label": "low"
+      "pagu": "400000000.0",
+      "lembaga": "Kota Semarang",
+      "label": "high"
+    },
+    {
+      "paket": "Renovasi Pagar Depan Kantor",
+      "jenisPengadaan": "Pekerjaan Konstruksi",
+      "metode": "Penunjukan Langsung",
+      "pagu": "1950000000.0",
+      "lembaga": "Kementerian PUPR",
+      "label": "high"
+    },
+    {
+      "paket": "Pengadaan Kapal Selam untuk Perjalanan Dinas Kelurahan",
+      "jenisPengadaan": "Barang",
+      "metode": "Tender",
+      "pagu": "50000000000.0",
+      "lembaga": "Kab. Wakanda",
+      "label": "absurd"
+    },
+    {
+      "paket": "Jasa Pawang Hujan Event Tahunan",
+      "jenisPengadaan": "Jasa Lainnya",
+      "metode": "Pengadaan Langsung",
+      "pagu": "250000000.0",
+      "lembaga": "Dinas Pariwisata",
+      "label": "absurd"
+    },
+    {
+      "paket": "Pembelian 1 Ekor Ayam Kampung",
+      "jenisPengadaan": "Barang",
+      "metode": "Tender Internasional",
+      "pagu": "15000000.0",
+      "lembaga": "Kementerian Pertanian",
+      "label": "absurd"
+    },
+    {
+      "paket": "Konsultansi Penyelidikan Keberadaan Alien",
+      "jenisPengadaan": "Jasa Konsultansi",
+      "metode": "Penunjukan Langsung",
+      "pagu": "2000000000.0",
+      "lembaga": "LAPAN",
+      "label": "absurd"
     }
   ]
 }
