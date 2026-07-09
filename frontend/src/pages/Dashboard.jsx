@@ -19,7 +19,12 @@ const Dashboard = () => {
   useEffect(() => {
     const fetchDashboardData = async () => {
       try {
-        const response = await fetch('http://localhost:8000/dashboard');
+        const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:8000';
+        const response = await fetch(`${API_URL}/dashboard`, {
+          headers: {
+            'ngrok-skip-browser-warning': 'true',
+          }
+        });
         if (!response.ok) {
           throw new Error('Failed to fetch dashboard data');
         }

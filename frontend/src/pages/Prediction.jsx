@@ -23,10 +23,12 @@ const Prediction = () => {
     }
 
     try {
-      const response = await fetch('http://localhost:8000/predict', {
+      const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:8000';
+      const response = await fetch(`${API_URL}/predict`, {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
+          'ngrok-skip-browser-warning': 'true',
         },
         body: JSON.stringify(data),
       });
